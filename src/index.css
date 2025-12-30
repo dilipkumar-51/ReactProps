@@ -1,0 +1,111 @@
+*{
+  padding: 0px;
+  margin: 0px;
+  box-sizing: border-box;
+  font-family: ProductSans;
+}
+@font-face {
+  font-family: ProductSans;
+  src: url(../public/fonts/Product\ Sans\ Regular.ttf);
+}
+body{
+  overflow-x: hidden;
+}
+#bike_images_div{
+  display: flex;
+  width: fit-content;
+  transition: all 500ms ease-in-out;
+}
+#images_div{
+  width: 23.72vw;
+  height: 55vh;
+  float: left;
+  padding: 2vw;
+  background-color: rgb(0, 0, 0);
+  margin: .5vw;
+  border-radius: 2vw;
+  transition: all 200ms ease-in-out;
+  color: white;
+}
+#bike_image{
+  width: 100%;
+  height: 12.5vw;
+  border-radius: 1vw;
+  transition: all 100ms ease-in-out;
+}
+#images_div:hover{
+  box-shadow: 0px 0px 20px black;
+}
+#bike_name{
+  text-align: center;
+  background-image: url(../public/images/.jpg);
+}
+#bike_image:hover{
+  transform: scale(1.1);
+}
+#hotel_image{
+  width: 100%;
+  border-radius: 10px;
+}
+#hotel_card{
+  float: left;
+  width: 23.7vw;
+  /* height: 60vh; */
+  margin: .5vw;
+  padding: 10px;
+  border-radius: 10px;
+  background-image: linear-gradient(to bottom right,orange,purple,pink,orange,peachpuff);
+}
+#food_image,#movie_image,#product_image{
+  width: 100%;
+  height: 65%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+#food_card,#movie_card,#product_card{
+  border-radius: 10px;
+  background-image: conic-gradient(black,red);
+  float: left;
+  margin: .5vw;
+  padding: 10px;
+  width: 23.7vw;
+  height: 60vh;
+}
+#food_card{
+  background-image: linear-gradient(to bottom right,gold 20%,white 70%,orange);
+}
+#movie_card{
+  background-image: linear-gradient(to bottom right,blue,white 50%,black);
+  height: 72.5vh;
+}
+#product_card{
+  height: 72.5vh;
+  background-image: linear-gradient(to bottom right,red,white,black);
+}
+#scroll_right_button,#scroll_left_button{
+  width: 4vw;
+  height: 4vw;
+  font-size: 3vw;
+  border-radius: 50%;
+  outline: none;
+  border: none;
+  background-color: red;
+  position: absolute;
+  top: 10vw;
+  cursor: pointer;
+  z-index: 1;
+  box-shadow: 0px 0px 10px red;
+}
+#scroll_right_button{
+  right: 0vw;
+}
+#left_arrow{
+  position: relative;
+  top: -.15vw;
+  left: -.25vw;
+}
+#right_arrow{
+  position: relative;
+  left: .3vw;
+  top: -.18vw;
+}
